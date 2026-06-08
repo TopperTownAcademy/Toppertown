@@ -87,8 +87,8 @@ export default function Contact() {
                     <Phone size={24} className="text-mint-200" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-lg">Phone</h4>
-                    <p className="text-mint-100 mt-1">Joanna Joyce<br/>+91 98765 43210</p>
+                    <h4 className="font-semibold text-lg">Phone / WhatsApp</h4>
+                    <p className="text-mint-100 mt-1">+91 76049 74269</p>
                   </div>
                 </div>
 
