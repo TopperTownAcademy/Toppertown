@@ -1,26 +1,85 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-mint-50: #f2fbf5;
+  --color-mint-100: #e6f7eb;
+  --color-mint-200: #ccefd8;
+  --color-mint: #B7E4C7;
+  --color-mint-400: #9dd8b2;
+  --color-emerald-dark: #2D6A4F;
+  --color-black: #000000;
+  --color-white: #FFFFFF;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-inter), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, var(--color-mint) 0%, var(--color-white) 100%);
+  color: var(--color-black);
+  overflow-x: hidden;
+  background-attachment: fixed;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(45, 106, 79, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.glass-card:hover {
+  box-shadow: 0 16px 40px 0 rgba(0, 0, 0, 0.08);
+  transform: translateY(-6px);
+}
+
+.glass-button-primary {
+  background: var(--color-emerald-dark);
+  color: var(--color-white);
+  box-shadow: 0 10px 20px -5px rgba(45, 106, 79, 0.4);
+  transition: all 0.3s ease;
+}
+
+.glass-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -5px rgba(45, 106, 79, 0.5);
+}
+
+.glass-button-ghost {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: var(--color-emerald-dark);
+  transition: all 0.3s ease;
+}
+
+.glass-button-ghost:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px -4px rgba(45, 106, 79, 0.1);
+}
+
+/* Neumorphic Input */
+.neu-input {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.05), inset -2px -2px 5px rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transition: all 0.2s ease;
+}
+
+.neu-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.05), inset -4px -4px 8px rgba(255, 255, 255, 0.8), 0 0 0 2px rgba(45, 106, 79, 0.2);
 }
