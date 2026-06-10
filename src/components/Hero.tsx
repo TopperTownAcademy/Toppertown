@@ -32,10 +32,19 @@ export default function Hero() {
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-12 mb-16">
             <div className="flex-1 text-center lg:text-left">
-              <motion.h1
+              <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-mint-100/80 text-emerald-dark font-extrabold text-sm border border-emerald-dark/10 shadow-sm mb-6 hover:scale-105 transition-transform"
+              >
+                <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-dark animate-pulse"></span>
+                Freelancing for Schools & Colleges: Spoken English & Phonics Class
+              </motion.div>
+              <motion.h1
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.1 }}
                 className="text-5xl md:text-7xl font-extrabold tracking-tight text-black mb-6"
               >
                 Fall in Love with <br />

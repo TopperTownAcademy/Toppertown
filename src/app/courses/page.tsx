@@ -88,6 +88,15 @@ export default function CoursesPage() {
       pricing: "Contact for pricing",
       schedule: "After school hours till 7:00 PM"
     },
+    {
+      title: "Freelancing for Schools & Colleges",
+      icon: "🏫",
+      description: "Bringing our premium Spoken English and Phonics programs directly to schools and colleges.",
+      color: "from-emerald-dark/10 to-emerald-dark/20",
+      features: ["Customized Spoken English syllabus", "Fun & interactive Phonics classes", "Experienced visiting faculty", "Institutional collaboration"],
+      pricing: "Contact for Institutional Pricing",
+      schedule: "Flexible schedules aligned with institution hours"
+    },
   ];
 
   return (
@@ -110,7 +119,7 @@ export default function CoursesPage() {
             transition={{ delay: 0.1 }}
             className="text-xl text-black/70 font-medium max-w-2xl mx-auto leading-relaxed"
           >
-            Explore our comprehensive suite of 9 detailed courses, designed to nurture potential across all ages.
+            Explore our comprehensive suite of courses and institutional programs, designed to nurture potential across all ages.
           </motion.p>
         </div>
       </section>

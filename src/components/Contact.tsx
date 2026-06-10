@@ -88,7 +88,14 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-lg">Phone / WhatsApp</h4>
-                    <p className="text-mint-100 mt-1">+91 76049 74269</p>
+                    <a 
+                      href="https://wa.me/917604974269" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-mint-100 mt-1 block hover:text-white hover:underline transition-colors"
+                    >
+                      +91 76049 74269
+                    </a>
                   </div>
                 </div>
 

@@ -133,7 +133,7 @@ export default function Testimonials() {
 
       <div className="container mx-auto px-6 mt-16 text-center relative z-10">
         <a
-          href="https://www.google.com/search?q=Topper+Town+Academy+Ayanavaram+Chennai"
+          href="https://g.page/r/CZOPnKhtOBDiEBM/review"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 glass-button-primary px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform"

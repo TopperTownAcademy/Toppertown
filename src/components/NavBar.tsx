@@ -49,7 +49,9 @@ export default function Navbar() {
         {/* CTA Button */}
         <div className="hidden md:block">
           <Link 
-            href="#" 
+            href="https://wa.me/917604974269" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="glass-button-primary px-6 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2"
           >
             Chat on WhatsApp
@@ -70,7 +72,7 @@ export default function Navbar() {
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="absolute top-20 left-4 right-4 glass-card rounded-2xl p-6 flex flex-col gap-4 md:hidden"
+          className="absolute top-20 left-4 right-4 bg-white shadow-xl border border-emerald-dark/10 rounded-2xl p-6 flex flex-col gap-4 md:hidden"
         >
           <Link href="/" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Home</Link>
           <Link href="/courses" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Courses</Link>
@@ -78,7 +80,9 @@ export default function Navbar() {
           <Link href="/why-us" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Why Us</Link>
           <Link href="/contact" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Contact</Link>
           <Link 
-            href="#" 
+            href="https://wa.me/917604974269" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="glass-button-primary px-6 py-3 rounded-full text-center font-semibold mt-4"
             onClick={() => setIsOpen(false)}
           >

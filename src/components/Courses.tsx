@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { BookOpen, Brain, Baby, GraduationCap, PenTool, Type, Languages, Palette } from "lucide-react";
+import { BookOpen, Brain, Baby, GraduationCap, PenTool, Type, Languages, Palette, School } from "lucide-react";
 import React from "react";
 
 const courses = [
@@ -67,6 +67,13 @@ const courses = [
     description: "A safe, nurturing environment for your little ones.",
     icon: <Baby size={32} className="text-emerald-dark" />,
     delay: 0.9,
+  },
+  {
+    id: 10,
+    title: "Freelancing for Schools & Colleges",
+    description: "Conducting professional Spoken English and Phonics classes directly on campuses.",
+    icon: <School size={32} className="text-emerald-dark" />,
+    delay: 1.0,
   },
 ];
 
@@ -166,7 +173,7 @@ export default function Courses() {
             transition={{ duration: 0.6 }}
             className="text-4xl md:text-5xl font-extrabold text-black mb-4"
           >
-            9 Courses, One <span className="text-emerald-dark">Destination</span>
+            Courses & Programs, One <span className="text-emerald-dark">Destination</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
