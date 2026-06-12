@@ -78,7 +78,14 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-lg">Address</h4>
-                    <p className="text-mint-100 mt-1">Topper Town Academy,<br/>Chennai, Tamil Nadu</p>
+                    <a 
+                      href="https://maps.app.goo.gl/buy8sg1HZNSVKW9R9" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-mint-100 mt-1 block hover:text-white hover:underline transition-colors"
+                    >
+                      #16, Market Street,<br/>Ayanavaram, Chennai
+                    </a>
                   </div>
                 </div>
 
@@ -187,6 +194,8 @@ export default function Contact() {
                   <option value="Drawing">Drawing</option>
                   <option value="Tuition (KG to 8th Std)">Tuition (KG to 8th Std)</option>
                   <option value="After School Day Care">After School Day Care</option>
+                  <option value="Freelancing for Schools & Colleges">Freelancing for Schools & Colleges</option>
+                  <option value="Teacher's Course">Teacher's Course</option>
                 </select>
               </div>
 

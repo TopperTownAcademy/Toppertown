@@ -69,7 +69,14 @@ export default function Footer() {
 
       <div className="border-t border-white/10 pt-8 max-w-7xl mx-auto px-4 md:px-8 text-center text-mint-100/60 font-medium text-sm relative z-10">
         <p className="mb-2">© 2026 Topper Town Academy. All rights reserved.</p>
-        <p>#16, Market Street, Ayanavaram, Chennai</p>
+        <a 
+          href="https://maps.app.goo.gl/buy8sg1HZNSVKW9R9" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="hover:text-white transition-colors"
+        >
+          #16, Market Street, Ayanavaram, Chennai
+        </a>
       </div>
     </footer>
   );

@@ -97,6 +97,20 @@ export default function CoursesPage() {
       pricing: "Contact for Institutional Pricing",
       schedule: "Flexible schedules aligned with institution hours"
     },
+    {
+      title: "Teacher's Course",
+      icon: "🎓",
+      description: "Enhance your career as an educator with our specialized, certified training courses.",
+      color: "from-mint-50 to-mint-100",
+      features: [
+        "Phonics classes (4months) - Certified course.",
+        "Spoken English classes (6months)- Certified course.",
+        "Modern pedagogy & teaching methods",
+        "Certification upon completion"
+      ],
+      pricing: "Contact for pricing",
+      schedule: "Flexible batches available"
+    },
   ];
 
   return (

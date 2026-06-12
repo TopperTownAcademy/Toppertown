@@ -127,7 +127,7 @@ export default function Hero() {
             {[
               {
                 icon: <BookOpen size={24} />,
-                title: "9",
+                title: "10+",
                 desc: "Courses",
                 delay: 0,
                 anim: [-5, 5, -5]

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { BookOpen, Brain, Baby, GraduationCap, PenTool, Type, Languages, Palette, School } from "lucide-react";
+import { BookOpen, Brain, Baby, GraduationCap, PenTool, Type, Languages, Palette, School, Award } from "lucide-react";
 import React from "react";
 
 const courses = [
@@ -74,6 +74,13 @@ const courses = [
     description: "Conducting professional Spoken English and Phonics classes directly on campuses.",
     icon: <School size={32} className="text-emerald-dark" />,
     delay: 1.0,
+  },
+  {
+    id: 11,
+    title: "Teacher's Course",
+    description: "Certified Phonics (4 months) and Spoken English (6 months) training courses for educators.",
+    icon: <Award size={32} className="text-emerald-dark" />,
+    delay: 1.1,
   },
 ];
 

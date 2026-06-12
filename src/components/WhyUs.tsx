@@ -152,7 +152,7 @@ export default function WhyUs() {
               Instagram
             </a>
             <a
-              href="https://goo.gl/maps/search/Topper+Town+Academy+Ayanavaram"
+              href="https://maps.app.goo.gl/buy8sg1HZNSVKW9R9"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex justify-center items-center gap-2 bg-mint-200 text-emerald-dark border-emerald-dark/20 px-4 py-3 rounded-2xl font-bold hover:bg-mint-300 hover:scale-105 transition-all text-sm shadow-sm"
