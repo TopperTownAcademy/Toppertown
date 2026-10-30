@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/NavBar";
+import ChristmasPopupModal from "@/components/ChristmasPopupModal";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -10,12 +13,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Topper Town Academy | Fall in Love with Learning",
   description: "Chennai's Premier Learning Academy offering 7 comprehensive courses for toddlers to adults. Enroll today!",
-  keywords: "Topper Town Academy, Kids Learning, Phonics, Tuition Chennai, Spoken English",
+  keywords: "Topper Town Academy, Kids Learning, Phonics, Tuition Chennai, Spoken English, Christmas Competitions 2026",
 };
-
-import Footer from "@/components/Footer";
-
-import Navbar from "@/components/NavBar";
 
 export default function RootLayout({
   children,
@@ -29,6 +28,7 @@ export default function RootLayout({
         <main className="flex-grow">
           {children}
         </main>
+        <ChristmasPopupModal />
         <Footer />
       </body>
     </html>

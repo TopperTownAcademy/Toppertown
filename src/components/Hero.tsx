@@ -4,8 +4,10 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Users, DollarSign, MessageCircle, Type } from "lucide-react";
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { useIsChristmasEventActive } from "@/utils/christmasEvent";
 
 export default function Hero() {
+  const isEventActive = useIsChristmasEventActive();
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-32 pb-12 overflow-hidden">
       {/* Background Animated Spheres */}
@@ -74,6 +76,15 @@ export default function Hero() {
                 transition={{ duration: 0.8, delay: 0.4 }}
                 className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
               >
+                {isEventActive && (
+                  <a 
+                    href="#christmas-event" 
+                    className="w-full sm:w-auto px-7 py-4 rounded-full text-base font-extrabold flex items-center justify-center gap-2 bg-gradient-to-r from-red-600 via-rose-600 to-red-700 text-white shadow-lg shadow-red-500/30 hover:scale-105 active:scale-95 transition-all"
+                  >
+                    <span>🎄 Christmas Events 2026</span>
+                    <span className="text-xs bg-amber-300 text-red-950 font-black px-2.5 py-0.5 rounded-full">New!</span>
+                  </a>
+                )}
                 <Link href="/contact" className="w-full sm:w-auto glass-button-primary px-8 py-4 rounded-full text-lg font-semibold flex items-center justify-center gap-2">
                   Enroll Today
                   <ArrowRight size={20} />

@@ -5,8 +5,10 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { useIsChristmasEventActive } from "@/utils/christmasEvent";
 
 export default function Navbar() {
+  const isEventActive = useIsChristmasEventActive();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -38,8 +40,16 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-8 text-black/80 font-medium">
+        <div className="hidden md:flex items-center gap-7 text-black/80 font-medium text-sm">
           <Link href="/" className="hover:text-emerald-dark transition-colors">Home</Link>
+          {isEventActive && (
+            <Link href="/events" className="hover:text-red-700 transition-colors flex items-center gap-1.5 font-bold text-red-600 group">
+              <span>Events</span>
+              <span className="text-[10px] bg-gradient-to-r from-red-600 to-rose-600 text-white px-2 py-0.5 rounded-full font-black animate-pulse shadow-sm group-hover:scale-105 transition-transform">
+                Christmas 🎄
+              </span>
+            </Link>
+          )}
           <Link href="/courses" className="hover:text-emerald-dark transition-colors">Courses</Link>
           <Link href="/gallery" className="hover:text-emerald-dark transition-colors">Gallery</Link>
           <Link href="/why-us" className="hover:text-emerald-dark transition-colors">Why Us</Link>
@@ -75,6 +85,12 @@ export default function Navbar() {
           className="absolute top-20 left-4 right-4 bg-white shadow-xl border border-emerald-dark/10 rounded-2xl p-6 flex flex-col gap-4 md:hidden"
         >
           <Link href="/" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Home</Link>
+          {isEventActive && (
+            <Link href="/events" onClick={() => setIsOpen(false)} className="text-lg font-bold text-red-600 flex items-center justify-between">
+              <span>Christmas Events 2026</span>
+              <span className="text-xs bg-red-600 text-white px-2.5 py-0.5 rounded-full font-bold">New 🎄</span>
+            </Link>
+          )}
           <Link href="/courses" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Courses</Link>
           <Link href="/gallery" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Gallery</Link>
           <Link href="/why-us" onClick={() => setIsOpen(false)} className="text-lg font-medium text-black">Why Us</Link>
