@@ -50,7 +50,7 @@ export const COMPETITIONS_DATA: CompetitionItem[] = [
     name: "Christmas Painting Competition",
     shortTitle: "Painting",
     category: "Art & Creativity",
-    date: "28th November",
+    date: "21st November",
     age: "5 to 15 years",
     fee: 100,
     theme: "Christmas Theme",
